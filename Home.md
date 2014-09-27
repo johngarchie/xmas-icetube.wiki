@@ -1,1 +1,1 @@
-The xmas-icetube wiki does not exist.
+Currently, there is no Wiki documentation for the xmas-icetube project, but the documentation in the project itself is decent.  Check out the README file for an overview of the project and references to the hardware and firmware documentation.
