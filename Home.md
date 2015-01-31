@@ -1,1 +1,3 @@
-Currently, there is no Wiki documentation for the xmas-icetube project, but the documentation in the project itself is decent.  Check out the README file for an overview of the project and references to the hardware and firmware documentation.
+The Wiki documentation for the xmas-icetube project consists of a few tutorials that complement the primary documentation.  These tutorials are listed on the bar to the right.
+
+The primary documentation is written in plain-text within the project itself.  Check out the main [README](https://github.com/johngarchie/xmas-icetube#readme) file for an overview of this project.  The software and hardware portions are documented in the [firmware/README](https://github.com/johngarchie/xmas-icetube/tree/master/firmware#readme) and [hardware/README](https://github.com/johngarchie/xmas-icetube/tree/master/hardware#readme) files, respectively.
